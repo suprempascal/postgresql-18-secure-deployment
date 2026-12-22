@@ -66,9 +66,10 @@ The project is organized into seven technical stages:
 ├── README.md
 ├── LICENSE
 └── .gitignore
+```
 
 See the individual directories for detailed documentation and resources.
-Security Approach
+## Security Approach
 The project follows these security principles:
 - Least privilege
 - Explicit access control
@@ -78,24 +79,25 @@ The project follows these security principles:
 - Reproducible configuration
 No credentials, private keys or sensitive infrastructure information
 should be committed to this repository.
-Validation
+## Validation
 Each implemented security measure will be accompanied by documented
 verification procedures and observed results.
 
 Tests will distinguish between expected and actual outcomes.
-Project Status
+## Project Status
 Status: Work in progress
 
 Technical implementation, validation and documentation will be
 completed progressively.
-Disclaimer
+## Disclaimer
 This project is intended for educational and technical documentation
 purposes.
 
 It is not a production deployment guide. Configuration examples must
 be reviewed and adapted before being used in production environments.
-Author
+
+## Author
 Supr3m Pascal
 
-Systems Administrations |Networking | Cybersecurity
+Systems Administration |Networking | Cybersecurity
 
